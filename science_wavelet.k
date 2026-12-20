@@ -2,7 +2,7 @@ namespace science_wavelet;
 
 import std;
 import math;
-import .internal.core;
+import .internal.science_wavelet_core;
 
 struct WaveletResult {
     ok:         bool    = false,
@@ -21,7 +21,7 @@ fn wavelet_diagnostic(rc: i64) -> const u8[:] {
 // inverse == false: forward Haar DWT; inverse == true: inverse Haar DWT
 fn transform_wave(sig: const f64[:], inverse: bool) -> WaveletResult {
     let n = sig.len;
-    if !core::is_pow2(n) || n > 16 {
+    if !science_wavelet_core::is_pow2(n) || n > 16 {
         return WaveletResult { ok: false, rc: 1, .. };
     }
     var out = WaveletResult { ok: true, rc: 0, len: n, .. };

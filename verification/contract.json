@@ -2,7 +2,7 @@
   "scope": "正交 Haar 离散小波正/逆变换，校验 2 的幂次信号长度并满足 Parseval 能量守恒与无损重构。",
   "domain": "信号长度 0..16（含非 2 的幂次）与正逆变换模式共 24 组状态。",
   "mutant": [
-    "    if !core::is_pow2(n) || n > 16 {",
-    "    if !core::is_pow2(n) || n >= 16 {"
+    "    if !science_wavelet_core::is_pow2(n) || n > 16 {",
+    "    if !science_wavelet_core::is_pow2(n) || n >= 16 {"
   ]
 }
