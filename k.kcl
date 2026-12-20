@@ -1,6 +1,6 @@
 package {
     name = "science_wavelet"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1636 K 小波变换 (科学计算与智能 / 科学计算)"
