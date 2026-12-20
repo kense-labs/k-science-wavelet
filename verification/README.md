@@ -1,10 +1,10 @@
 # 有限域契约验证
 
-- 实现提交 `a3f261c5fa3085477c30194a4c39a7b318252ea7`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `b72d56f025f15b3e6ed693381e1e3861514ebb43`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为正交 Haar 离散小波正/逆变换，校验 2 的幂次信号长度并满足 Parseval 能量守恒与无损重构。
 - [独立判据及枚举](model.k) 生成 12 个观察值，期望为真的有 8 个，为假的有 4 个。
 - 输入边界为信号长度 0..16（含非 2 的幂次）与正逆变换模式共 24 组状态。
-- 契约文件 SHA-256 为 `cd56d3437f66f02c0b44061aaa2cc33bd09ce689d903df7b29ed559631410938`。
+- 契约文件 SHA-256 为 `f99012238a6e9c9553a014e8d9c98d0ed5997ff9da1ebffadc02bfb456fcbfdf`。
 
 ## 结果
 
@@ -21,7 +21,7 @@ TLC 穷举前 N−1 和全部 N 个观察值。每个编号由 K 测试程序的
 
 ## 反例
 
-在临时副本把 `    if !core::is_pow2(n) || n > 16 {` 改为 `    if !core::is_pow2(n) || n >= 16 {` 后，第 10 号观察值出现反例。预期 1，实际 0，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
+在临时副本把 `    if !science_wavelet_core::is_pow2(n) || n > 16 {` 改为 `    if !science_wavelet_core::is_pow2(n) || n >= 16 {` 后，第 10 号观察值出现反例。预期 1，实际 0，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
 
 ## 复核
 

@@ -1,6 +1,6 @@
 # k-science-wavelet
 
-K1636 · 小波变换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1636 · 小波变换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 正交 Haar 离散小波正/逆变换，校验 2 的幂次信号长度并满足 Parseval 能量守恒与无损重构。
 
@@ -11,7 +11,7 @@ K1636 · 小波变换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import science_wavelet;`：
 
 ```sh
-k add kense-labs/k-science-wavelet --version "^0.1.0"
+k add kense-labs/k-science-wavelet --version "^0.1.1"
 k lock
 k audit
 ```
