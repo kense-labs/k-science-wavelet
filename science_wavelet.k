@@ -13,13 +13,13 @@ struct WaveletResult {
     energy_out: f64     = 0.0,
 }
 
-fn wavelet_diagnostic(rc: i64) -> const u8[:] {
+inline fn wavelet_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "signal length must be power of two in 2..16";
 }
 
 // inverse == false: forward Haar DWT; inverse == true: inverse Haar DWT
-fn transform_wave(sig: const f64[:], inverse: bool) -> WaveletResult {
+inline fn transform_wave(sig: const f64[:], inverse: bool) -> WaveletResult {
     let n = sig.len;
     if !science_wavelet_core::is_pow2(n) || n > 16 {
         return WaveletResult { ok: false, rc: 1, .. };
